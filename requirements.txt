@@ -1,0 +1,4 @@
+# Microsoft Agent Framework
+agent-framework==1.9.0
+agent-framework-devui
+python-dotenv
