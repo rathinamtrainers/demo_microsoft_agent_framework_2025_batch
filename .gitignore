@@ -1,0 +1,14 @@
+# secrets — never commit
+.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# stray editor backups
+*.py_1
+
+# workflow runtime + logs
+.checkpoints*/
+*.out

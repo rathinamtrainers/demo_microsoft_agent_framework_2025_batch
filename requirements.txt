@@ -1,0 +1,5 @@
+# Microsoft Agent Framework — Session 1 demo
+# Verified on agent-framework 1.9.0, Python 3.13.
+agent-framework==1.9.0      # meta-package; pulls ollama/openai/azure providers + core
+agent-framework-devui       # local browser UI for the agent
+python-dotenv               # MAF does NOT auto-load .env; we call load_dotenv()
